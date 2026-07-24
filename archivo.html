@@ -25,15 +25,59 @@
   a.item .desc{font-family:'Work Sans';font-size:14px;color:var(--cadena);text-align:right;max-width:60%;}
   a.item.actual{border-color:var(--papaya);}
   .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--verde-cancha);border:1px solid var(--verde-cancha);border-radius:20px;padding:2px 9px;margin-left:10px;}
+
+  .topnav{display:flex;justify-content:space-between;align-items:center;
+    padding:20px 28px;border-bottom:1px solid rgba(185,196,186,0.18);
+    background:rgba(15,38,32,0.92);}
+  .topnav .brand{font-family:'Anton',sans-serif;font-size:18px;}
+  .topnav .brand span{color:var(--papaya-2);}
+  .nav-menu{position:relative;}
+  .nav-menu-btn{background:transparent;border:1px solid rgba(185,196,186,0.35);
+    color:var(--crema);font-family:'IBM Plex Mono',monospace;font-size:12px;
+    padding:7px 12px;border-radius:3px;cursor:pointer;}
+  .nav-menu-btn:hover{border-color:var(--papaya);}
+  .nav-menu-panel{display:none;position:absolute;top:calc(100% + 8px);right:0;
+    background:var(--verde-monte-2);border:1px solid rgba(185,196,186,0.25);
+    border-radius:3px;min-width:240px;padding:8px;z-index:60;
+    box-shadow:0 12px 30px rgba(0,0,0,0.35);}
+  .nav-menu-panel.open{display:block;}
+  .nav-menu-panel a{display:block;padding:9px 12px;color:var(--crema);
+    text-decoration:none;font-family:'Work Sans',sans-serif;font-size:14px;border-radius:2px;}
+  .nav-menu-panel a:hover{background:rgba(232,98,44,0.12);color:var(--papaya-2);}
+  .nav-menu-panel a.current{color:var(--papaya-2);font-weight:600;}
+  .nav-menu-sep{height:1px;background:rgba(185,196,186,0.2);margin:6px 4px;}
+  .nav-menu-note{display:block;padding:6px 12px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--cadena);line-height:1.4;}
 </style>
 </head>
 <body>
+<div class="topnav">
+  <div class="brand">DISC GOLF <span>LATAM</span></div>
+  <div class="nav-menu">
+    <button class="nav-menu-btn" id="nav-menu-btn" aria-haspopup="true" aria-expanded="false">☰ Ediciones</button>
+    <div class="nav-menu-panel" id="nav-menu-panel">
+      <a href="index.html">Edición actual</a>
+      <div class="nav-menu-sep"></div>
+      <a href="archivo.html" class="current">Ver todo el archivo</a>
+      <a href="disc-golf-latam-archivo-2025.html">2025</a>
+      <a href="disc-golf-latam-archivo-2024.html">2024</a>
+      <a href="disc-golf-latam-archivo-2023.html">2023</a>
+      <a href="disc-golf-latam-archivo-2022.html">2022</a>
+      <a href="disc-golf-latam-archivo-2021.html">2021</a>
+      <div class="nav-menu-sep"></div>
+      <span class="nav-menu-note">Ediciones mensuales archivadas: ninguna todavía.</span>
+    </div>
+  </div>
+</div>
 <div class="wrap">
   <div class="eyebrow">Desde La Línea (DLL)</div>
   <h1>Archivo — Disc Golf LATAM</h1>
   <p class="lead">Cinco ediciones retrospectivas, una por año, construidas con fuentes públicas de la PDGA y medios especializados — de los primeros pasos en Colombia en 2021 al primer Campeonato Latinoamericano en 2025. El precedente sobre el que arranca esta revista.</p>
 
-  <div class="lista">
+  <div class="eyebrow" style="margin-top:0;">Ediciones mensuales archivadas</div>
+  <p class="lead" style="margin-bottom:16px;font-size:13px;">Todavía ninguna — la primera aparece acá cuando cierre agosto 2026 y arranque septiembre.</p>
+
+  <div class="eyebrow">Retrospectiva 2021–2025</div>
+  <div class="lista" style="margin-top:14px;">
     <a class="item actual" href="index.html">
       <span class="anio">Edición actual<span class="tag">En curso</span></span>
       <span class="desc">Agosto 2026 — la edición mensual en vivo</span>
@@ -60,5 +104,11 @@
     </a>
   </div>
 </div>
+<script>
+const navBtn = document.getElementById('nav-menu-btn');
+const navPanel = document.getElementById('nav-menu-panel');
+navBtn.addEventListener('click', (e) => { e.stopPropagation(); const o = navPanel.classList.toggle('open'); navBtn.setAttribute('aria-expanded', o); });
+document.addEventListener('click', (e) => { if (!e.target.closest('.nav-menu')) { navPanel.classList.remove('open'); navBtn.setAttribute('aria-expanded','false'); } });
+</script>
 </body>
 </html>
