@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disc Golf LATAM — Archivo</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --verde-monte:#16342A; --verde-monte-2:#0F2620; --verde-cancha:#3E7A5C; --papaya:#E8622C; --papaya-2:#F3894F; --cadena:#B9C4BA; --crema:#F3EEE2; --tinta:#12201A; }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--verde-monte);color:var(--crema);font-family:'Work Sans',sans-serif;line-height:1.5;}
+  .wrap{max-width:880px;margin:0 auto;padding:64px 28px;}
+  .eyebrow{font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--papaya-2);}
+  h1{font-family:'Anton',sans-serif;font-size:clamp(34px,6vw,54px);text-transform:uppercase;margin:14px 0 8px;}
+  p.lead{color:var(--cadena);max-width:520px;margin-bottom:40px;}
+  .lista{display:flex;flex-direction:column;gap:14px;}
+  a.item{
+    display:flex;justify-content:space-between;align-items:center;
+    background:var(--verde-monte-2);border:1px solid rgba(185,196,186,0.18);
+    border-radius:2px;padding:20px 24px;text-decoration:none;color:var(--crema);
+    transition:border-color .15s;
+  }
+  a.item:hover{border-color:var(--papaya);}
+  a.item .anio{font-family:'Anton',sans-serif;font-size:26px;color:var(--papaya-2);}
+  a.item .desc{font-family:'Work Sans';font-size:14px;color:var(--cadena);text-align:right;max-width:60%;}
+  a.item.actual{border-color:var(--papaya);}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--verde-cancha);border:1px solid var(--verde-cancha);border-radius:20px;padding:2px 9px;margin-left:10px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Desde La Línea (DLL)</div>
+  <h1>Archivo — Disc Golf LATAM</h1>
+  <p class="lead">Cinco ediciones retrospectivas, una por año, construidas con fuentes públicas de la PDGA y medios especializados — de los primeros pasos en Colombia en 2021 al primer Campeonato Latinoamericano en 2025. El precedente sobre el que arranca esta revista.</p>
+
+  <div class="lista">
+    <a class="item actual" href="index.html">
+      <span class="anio">Edición actual<span class="tag">En curso</span></span>
+      <span class="desc">Agosto 2026 — la edición mensual en vivo</span>
+    </a>
+    <a class="item" href="disc-golf-latam-archivo-2025.html">
+      <span class="anio">2025</span>
+      <span class="desc">El primer Campeonato Latinoamericano de Disc Golf</span>
+    </a>
+    <a class="item" href="disc-golf-latam-archivo-2024.html">
+      <span class="anio">2024</span>
+      <span class="desc">Guatemala pone la primera piedra hacia el campeonato continental</span>
+    </a>
+    <a class="item" href="disc-golf-latam-archivo-2023.html">
+      <span class="anio">2023</span>
+      <span class="desc">Puerto Rico entra al mapa: empieza la búsqueda de una cancha</span>
+    </a>
+    <a class="item" href="disc-golf-latam-archivo-2022.html">
+      <span class="anio">2022</span>
+      <span class="desc">Nace PDGA Latinoamérica, con coordinador regional propio</span>
+    </a>
+    <a class="item" href="disc-golf-latam-archivo-2021.html">
+      <span class="anio">2021</span>
+      <span class="desc">Colombia empieza a jugar: nace "Disc Golf para todxs"</span>
+    </a>
+  </div>
+</div>
+</body>
+</html>
